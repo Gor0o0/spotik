@@ -36,6 +36,8 @@ function App(){
         <div className='App'>
           {/*РАзмещаем компонент Header в начале страницы */}
           <Header /> 
+          {/* добавление формы и переача функции handleAddTrack */}
+          <AddTrackForm onAddTrack={handleAddTrack} />
           {/* Рендер (отобрадение\вывод) треков динамически () */}
           {tracks.map(track =>(
             <Track 

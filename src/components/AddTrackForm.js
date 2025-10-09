@@ -13,7 +13,7 @@ function AddTrackForm({onAddTrack}){
 
         //создаем новый трек
         const newTrack = {
-            id:: Date.now(), // простой способ сделать уникальный id (нынешняя дата)
+            id: Date.now(), // простой способ сделать уникальный id (нынешняя дата)
             title,
             artist,
             duration
