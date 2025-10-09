@@ -1,0 +1,29 @@
+.track{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #282828;
+}
+
+.track:hover{
+    background-color: #282828b7;
+    cursor: pointer;
+}
+
+.track-title{
+    margin: 0;
+    color: rgb(80, 17, 17);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.track-artist{
+    margin: 5px 0 0 0;
+    color: rgb(192, 11, 11);
+    font-size: 16px;
+}
+
+.track-duration{
+    color: rgb(170, 10, 10);
+}
